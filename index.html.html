@@ -1,0 +1,1330 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>High Roofing Leads | Exclusive Outsourced Cold-Calling & Appointments</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #F8FAFC;
+      --bg-alt: #EEF2F7;
+      --surface: #FFFFFF;
+      --navy-dark: #0B1528;
+      --gold: #B88E2F;
+      --gold-bright: #D4AA47;
+      --gold-soft: rgba(184, 142, 47, 0.12);
+      --border: #E2E8F0;
+      --text: #0F172A;
+      --muted: #475569;
+      --success: #059669;
+      --header-bg: rgba(255, 255, 255, 0.92);
+      --shadow: 0 12px 30px rgba(15, 23, 42, 0.06);
+    }
+
+    body.dark-mode {
+      --bg: #070E1B;
+      --bg-alt: #0C162A;
+      --surface: #111F3A;
+      --navy-dark: #060C17;
+      --gold: #CFA440;
+      --gold-bright: #E5C168;
+      --gold-soft: rgba(207, 164, 64, 0.15);
+      --border: rgba(255, 255, 255, 0.09);
+      --text: #F8FAFC;
+      --muted: #94A3B8;
+      --success: #10B981;
+      --header-bg: rgba(7, 14, 27, 0.9);
+      --shadow: 0 18px 40px rgba(0, 0, 0, 0.42);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      overflow-x: hidden;
+      transition: background-color 0.35s ease, color 0.35s ease;
+    }
+
+    h1, h2, h3, .serif {
+      font-family: 'Playfair Display', serif;
+      color: var(--text);
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Top Scroll Progress Bar */
+    .scroll-progress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 3px;
+      width: 0%;
+      background: linear-gradient(90deg, var(--gold), var(--gold-bright));
+      z-index: 1200;
+      transition: width 0.1s linear;
+    }
+
+    /* Smooth Scroll Reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+                  transform 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+                  background-color 0.35s ease,
+                  border-color 0.35s ease;
+    }
+    .reveal.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Header */
+    header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 1000;
+      background: var(--header-bg);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      transition: background-color 0.35s ease, border-color 0.35s ease;
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 78px;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--text);
+    }
+
+    .brand img {
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+      object-fit: cover;
+      border: 1px solid rgba(184, 142, 47, 0.4);
+    }
+
+    .brand-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.2rem;
+      font-weight: 700;
+      display: block;
+      line-height: 1.1;
+    }
+
+    .brand-sub {
+      font-size: 0.63rem;
+      letter-spacing: 1.7px;
+      color: var(--gold);
+      text-transform: uppercase;
+      font-weight: 700;
+      display: block;
+      margin-top: 3px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 26px;
+    }
+
+    .nav-links a {
+      color: var(--muted);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.92rem;
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover {
+      color: var(--gold);
+    }
+
+    .nav-right {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .theme-btn {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 9px 14px;
+      border-radius: 10px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.25s ease;
+    }
+
+    .theme-btn:hover {
+      border-color: var(--gold);
+      transform: translateY(-1px);
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 25px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.94rem;
+      text-decoration: none;
+      cursor: pointer;
+      border: none;
+      transition: all 0.25s ease;
+    }
+
+    .btn-gold {
+      background: linear-gradient(135deg, var(--gold-bright), var(--gold));
+      color: #09111E;
+      box-shadow: 0 8px 20px rgba(184, 142, 47, 0.25);
+    }
+
+    .btn-gold:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 26px rgba(184, 142, 47, 0.36);
+    }
+
+    .btn-outline {
+      background: var(--surface);
+      color: var(--text);
+      border: 1.5px solid var(--border);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--gold);
+      color: var(--gold);
+      transform: translateY(-2px);
+    }
+
+    /* Hero */
+    .hero {
+      padding: 150px 0 90px;
+      background: radial-gradient(circle at 82% 20%, rgba(184, 142, 47, 0.14), transparent 45%);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--gold-soft);
+      border: 1px solid rgba(184, 142, 47, 0.35);
+      color: var(--gold);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--success);
+    }
+
+    .hero h1 {
+      font-size: clamp(2.3rem, 4.3vw, 3.45rem);
+      line-height: 1.15;
+      margin-bottom: 20px;
+      font-weight: 800;
+    }
+
+    .hero h1 span {
+      color: var(--gold);
+    }
+
+    .hero p {
+      font-size: 1.06rem;
+      color: var(--muted);
+      margin-bottom: 28px;
+      max-width: 570px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 30px;
+    }
+
+    .trust-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      font-size: 0.88rem;
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    .check {
+      color: var(--gold);
+      font-weight: 800;
+    }
+
+    .hero-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 20px;
+      box-shadow: var(--shadow);
+      transition: transform 0.3s ease;
+    }
+
+    .hero-card:hover {
+      transform: translateY(-4px);
+    }
+
+    .hero-banner {
+      width: 100%;
+      border-radius: 12px;
+      margin-bottom: 14px;
+      display: block;
+    }
+
+    .hero-photo {
+      width: 100%;
+      height: 190px;
+      object-fit: cover;
+      border-radius: 12px;
+      margin-bottom: 16px;
+      display: block;
+      border: 1px solid var(--border);
+    }
+
+    .ticket {
+      background: var(--bg-alt);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px;
+    }
+
+    .ticket-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      font-size: 0.82rem;
+    }
+
+    .pill-ok {
+      background: rgba(16, 185, 129, 0.15);
+      color: var(--success);
+      padding: 3px 10px;
+      border-radius: 6px;
+      font-weight: 700;
+      font-size: 0.75rem;
+    }
+
+    .ticket-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    .ticket-grid strong {
+      display: block;
+      color: var(--text);
+      font-size: 0.88rem;
+    }
+
+    /* Stats */
+    .stats {
+      background: var(--navy-dark);
+      color: #FFFFFF;
+      padding: 44px 0;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+      text-align: center;
+    }
+
+    .stat-num {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.3rem;
+      font-weight: 800;
+      color: var(--gold-bright);
+    }
+
+    .stat-label {
+      color: #CBD5E1;
+      font-size: 0.88rem;
+      margin-top: 4px;
+    }
+
+    /* Sections */
+    section {
+      padding: 88px 0;
+    }
+
+    .alt-bg {
+      background: var(--bg-alt);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .sec-head {
+      text-align: center;
+      max-width: 700px;
+      margin: 0 auto 54px;
+    }
+
+    .sec-tag {
+      color: var(--gold);
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      display: block;
+      margin-bottom: 10px;
+    }
+
+    .sec-head h2 {
+      font-size: clamp(1.9rem, 3.4vw, 2.65rem);
+      margin-bottom: 12px;
+    }
+
+    .sec-head p {
+      color: var(--muted);
+      font-size: 1.02rem;
+    }
+
+    /* Calls */
+    .calls-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .call-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: var(--shadow);
+      transition: transform 0.28s ease, border-color 0.28s ease;
+    }
+
+    .call-card:hover {
+      transform: translateY(-6px);
+      border-color: var(--gold);
+    }
+
+    .call-thumb {
+      width: 100%;
+      height: 155px;
+      object-fit: cover;
+      display: block;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .call-body {
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      justify-content: space-between;
+    }
+
+    .call-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+    }
+
+    .call-tag {
+      background: var(--gold-soft);
+      color: var(--gold);
+      font-size: 0.74rem;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 6px;
+    }
+
+    .call-card h3 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.15rem;
+      margin-bottom: 8px;
+    }
+
+    .call-card p {
+      color: var(--muted);
+      font-size: 0.89rem;
+      margin-bottom: 14px;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-bottom: 16px;
+    }
+
+    .tags span {
+      background: var(--bg-alt);
+      border: 1px solid var(--border);
+      padding: 4px 9px;
+      border-radius: 6px;
+      font-size: 0.76rem;
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    .player {
+      background: var(--bg-alt);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .play-btn {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: var(--gold);
+      color: #09111E;
+      border: none;
+      cursor: pointer;
+      font-weight: bold;
+      flex-shrink: 0;
+      transition: transform 0.2s;
+    }
+
+    .play-btn:hover {
+      transform: scale(1.06);
+    }
+
+    .prog-wrap {
+      flex: 1;
+    }
+
+    .prog-bar {
+      height: 6px;
+      background: rgba(148, 163, 184, 0.35);
+      border-radius: 99px;
+      overflow: hidden;
+      cursor: pointer;
+      margin-bottom: 6px;
+    }
+
+    .prog-fill {
+      height: 100%;
+      width: 0%;
+      background: var(--gold);
+    }
+
+    .time-txt {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.74rem;
+      color: var(--muted);
+    }
+
+    /* Table */
+    .table-wrap {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+    }
+
+    th, td {
+      padding: 18px 22px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    th {
+      background: var(--bg-alt);
+      font-size: 0.88rem;
+      text-transform: uppercase;
+      color: var(--text);
+    }
+
+    th.hrl-col {
+      background: var(--navy-dark);
+      color: var(--gold-bright);
+    }
+
+    td.hrl-col {
+      background: var(--gold-soft);
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    /* Calculator */
+    .calc-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 40px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      align-items: center;
+      box-shadow: var(--shadow);
+    }
+
+    .slider-item {
+      margin-bottom: 22px;
+    }
+
+    .slider-top {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 8px;
+      font-weight: 700;
+      font-size: 0.94rem;
+    }
+
+    .slider-top span {
+      color: var(--gold);
+    }
+
+    input[type="range"] {
+      width: 100%;
+      accent-color: var(--gold);
+      cursor: pointer;
+    }
+
+    .calc-out {
+      background: var(--navy-dark);
+      color: #FFFFFF;
+      border-radius: 16px;
+      padding: 30px;
+      text-align: center;
+    }
+
+    .calc-num {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.8rem;
+      font-weight: 800;
+      color: var(--gold-bright);
+      margin: 8px 0;
+    }
+
+    /* Pricing */
+    .plans-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .plan {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 32px 26px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+      box-shadow: var(--shadow);
+      transition: transform 0.25s ease;
+    }
+
+    .plan:hover {
+      transform: translateY(-5px);
+    }
+
+    .plan.featured {
+      border: 2px solid var(--gold);
+    }
+
+    .pop-badge {
+      position: absolute;
+      top: -13px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: var(--gold);
+      color: #09111E;
+      font-size: 0.72rem;
+      font-weight: 800;
+      padding: 4px 14px;
+      border-radius: 999px;
+      text-transform: uppercase;
+    }
+
+    .plan-appts {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.2rem;
+      font-weight: 800;
+      color: var(--gold);
+      margin: 12px 0;
+    }
+
+    .plan ul {
+      list-style: none;
+      margin: 18px 0 26px;
+    }
+
+    .plan li {
+      padding: 7px 0;
+      font-size: 0.92rem;
+      color: var(--muted);
+      display: flex;
+      gap: 8px;
+    }
+
+    /* Form */
+    .form-card {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 38px;
+      box-shadow: var(--shadow);
+    }
+
+    .f-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-bottom: 18px;
+    }
+
+    .f-group {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    label {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    input, select {
+      background: var(--bg-alt);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+      font-family: inherit;
+      font-size: 0.94rem;
+      color: var(--text);
+      outline: none;
+      transition: border-color 0.2s, background-color 0.2s;
+    }
+
+    input:focus, select:focus {
+      border-color: var(--gold);
+      background: var(--surface);
+    }
+
+    .done-box {
+      display: none;
+      margin-top: 16px;
+      padding: 16px;
+      border-radius: 10px;
+      background: rgba(16, 185, 129, 0.14);
+      color: var(--success);
+      font-weight: 700;
+      text-align: center;
+    }
+
+    footer {
+      background: var(--navy-dark);
+      color: #94A3B8;
+      padding: 42px 0;
+      text-align: center;
+      font-size: 0.88rem;
+    }
+
+    @media (max-width: 980px) {
+      .hero-grid, .calc-card, .calls-grid, .plans-grid { grid-template-columns: 1fr; }
+      .stats-grid { grid-template-columns: repeat(2, 1fr); }
+      .nav-links { display: none; }
+    }
+
+    @media (max-width: 600px) {
+      .stats-grid, .f-grid { grid-template-columns: 1fr; }
+      .calc-card, .form-card { padding: 24px; }
+      .nav-right .btn-gold { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <header>
+    <div class="container nav-inner">
+      <a href="#" class="brand">
+        <img src="HRL_logo.png" alt="High Roofing Leads Logo">
+        <div>
+          <span class="brand-title">High Roofing Leads</span>
+          <span class="brand-sub">Outsourced Cold-Calling Services</span>
+        </div>
+      </a>
+      <nav class="nav-links">
+        <a href="#calls">Real Calls</a>
+        <a href="#compare">Why HRL</a>
+        <a href="#calculator">ROI Calculator</a>
+        <a href="#packages">Packages</a>
+      </nav>
+      <div class="nav-right">
+        <button class="theme-btn" id="themeToggle" type="button" aria-label="Toggle Light or Dark Mode">
+          <span id="themeIcon">🌙</span>
+          <span id="themeText">Dark</span>
+        </button>
+        <a href="#book" class="btn btn-gold" style="padding: 10px 18px; font-size: 0.86rem;">Lock ZIP Codes</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="reveal">
+        <div class="badge"><span class="dot"></span> Exclusive Territory Lock • 48-Hr Launch</div>
+        <h1>Fill Your Calendar With <span>Pre-Qualified Roofing</span> Inspections.</h1>
+        <p>Stop paying for shared leads. Our callers dial homeowners under <strong>your company name</strong>, verify roof age, home insurance, and decision-maker presence, and book directly onto your calendar.</p>
+        <div class="hero-actions">
+          <a href="#book" class="btn btn-gold">Check ZIP Code Availability →</a>
+          <a href="#calls" class="btn btn-outline">▶ Listen to Real Call Samples</a>
+        </div>
+        <div class="trust-row">
+          <span><b class="check">✓</b> 100% Exclusive Leads</span>
+          <span><b class="check">✓</b> Insurance & Age Verified</span>
+          <span><b class="check">✓</b> English & Spanish</span>
+        </div>
+      </div>
+
+      <div class="hero-card reveal">
+        <img src="HRL_google_form_header.png" alt="High Roofing Leads Header" class="hero-banner">
+        <img
+          src="https://images.unsplash.com/photo-1632759145351-1d592919f522?auto=format&fit=crop&w=900&q=80"
+          alt="Residential house roof inspection"
+          class="hero-photo"
+          onerror="this.style.display='none'"
+        >
+        <div class="ticket">
+          <div class="ticket-head">
+            <strong>📅 CONFIRMED INSPECTION</strong>
+            <span class="pill-ok">VERIFIED</span>
+          </div>
+          <div class="ticket-grid">
+            <div>Owner Status: <strong>Verified Homeowner</strong></div>
+            <div>Roof Age: <strong>10+ Years</strong></div>
+            <div>Insurance: <strong>Active Policy</strong></div>
+            <div>Contract Status: <strong>No Active Roofer</strong></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="stats">
+    <div class="container stats-grid">
+      <div class="reveal">
+        <div class="stat-num" data-target="14200">0</div>
+        <div class="stat-label">Inspections Booked</div>
+      </div>
+      <div class="reveal">
+        <div class="stat-num" data-target="91">0</div>
+        <div class="stat-label">Show-Up Rate (%)</div>
+      </div>
+      <div class="reveal">
+        <div class="stat-num" data-target="48">0</div>
+        <div class="stat-label">Hours to Launch</div>
+      </div>
+      <div class="reveal">
+        <div class="stat-num" data-target="100">0</div>
+        <div class="stat-label">Exclusive ZIP Lock (%)</div>
+      </div>
+    </div>
+  </div>
+
+  <section id="calls">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="sec-tag">Live Proof</span>
+        <h2>Listen to Real Qualified Calls</h2>
+        <p>Hear how our callers handle objections, check roof age and insurance, and lock confirmed inspection slots.</p>
+      </div>
+
+      <div class="calls-grid">
+        <div class="call-card reveal">
+          <img
+            src="https://images.unsplash.com/photo-1556745757-8d76bdb6984b?auto=format&fit=crop&w=800&q=80"
+            alt="Outbound sales call booking appointment"
+            class="call-thumb"
+            onerror="this.style.display='none'"
+          >
+          <div class="call-body">
+            <div>
+              <div class="call-top">
+                <span class="call-tag">CALL #01</span>
+                <span style="font-size: 0.8rem; color: var(--success); font-weight: 700;">✓ Sat 8:00 AM</span>
+              </div>
+              <h3>Confirmed Saturday Inspection</h3>
+              <p>Caller confirms schedule before a weekend trip, verifies property ownership, and sets a clear 8:00 AM arrival window.</p>
+              <div class="tags">
+                <span>✓ Owner Confirmed</span>
+                <span>✓ Exact Time Set</span>
+              </div>
+            </div>
+            <div class="player">
+              <button class="play-btn" data-audio="a1">▶</button>
+              <div class="prog-wrap">
+                <div class="prog-bar" data-for="a1"><div class="prog-fill" id="f-a1"></div></div>
+                <div class="time-txt"><span id="c-a1">0:00</span><span id="d-a1">1:34</span></div>
+              </div>
+              <audio id="a1" src="audio/HRL_1_final.mp3" preload="metadata"></audio>
+            </div>
+          </div>
+        </div>
+
+        <div class="call-card reveal">
+          <img
+            src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=800&q=80"
+            alt="Home inspection and roof check"
+            class="call-thumb"
+            onerror="this.style.display='none'"
+          >
+          <div class="call-body">
+            <div>
+              <div class="call-top">
+                <span class="call-tag">CALL #02</span>
+                <span style="font-size: 0.8rem; color: var(--success); font-weight: 700;">✓ Full Qualification</span>
+              </div>
+              <h3>10+ Year Roof & Insurance Check</h3>
+              <p>Homeowner works weekdays; caller pivots to weekend availability, confirms roof is over 10 years old, insured, and contract-free.</p>
+              <div class="tags">
+                <span>✓ Roof > 10 Yrs</span>
+                <span>✓ Insured</span>
+                <span>✓ No Contract</span>
+              </div>
+            </div>
+            <div class="player">
+              <button class="play-btn" data-audio="a2">▶</button>
+              <div class="prog-wrap">
+                <div class="prog-bar" data-for="a2"><div class="prog-fill" id="f-a2"></div></div>
+                <div class="time-txt"><span id="c-a2">0:00</span><span id="d-a2">3:34</span></div>
+              </div>
+              <audio id="a2" src="audio/HRL_2_final.mp3" preload="metadata"></audio>
+            </div>
+          </div>
+        </div>
+
+        <div class="call-card reveal">
+          <img
+            src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=800&q=80"
+            alt="Homeowner property consultation"
+            class="call-thumb"
+            onerror="this.style.display='none'"
+          >
+          <div class="call-body">
+            <div>
+              <div class="call-top">
+                <span class="call-tag">CALL #03</span>
+                <span style="font-size: 0.8rem; color: var(--success); font-weight: 700;">✓ Next-Day Slot</span>
+              </div>
+              <h3>Homeowner Ready for Estimate</h3>
+              <p>Homeowner wants a free roof estimate; caller verifies insurance and no prior contractor, then books 9:00 AM the next morning.</p>
+              <div class="tags">
+                <span>✓ Estimate Ready</span>
+                <span>✓ Insured</span>
+                <span>✓ 9:00 AM Booked</span>
+              </div>
+            </div>
+            <div class="player">
+              <button class="play-btn" data-audio="a3">▶</button>
+              <div class="prog-wrap">
+                <div class="prog-bar" data-for="a3"><div class="prog-fill" id="f-a3"></div></div>
+                <div class="time-txt"><span id="c-a3">0:00</span><span id="d-a3">1:43</span></div>
+              </div>
+              <audio id="a3" src="audio/HRL_3_final.mp3" preload="metadata"></audio>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="compare" class="alt-bg">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="sec-tag">Comparison</span>
+        <h2>Shared Lead Portals vs. High Roofing Leads</h2>
+        <p>See why roofing contractors prefer pre-qualified, exclusive appointments.</p>
+      </div>
+
+      <div class="table-wrap reveal">
+        <table>
+          <thead>
+            <tr>
+              <th>Criteria</th>
+              <th>Shared Lead Portals</th>
+              <th class="hrl-col">High Roofing Leads</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Exclusivity</td>
+              <td>Sent to multiple competitors</td>
+              <td class="hrl-col">✓ 100% Exclusive to You</td>
+            </tr>
+            <tr>
+              <td>Qualification</td>
+              <td>Basic form submission</td>
+              <td class="hrl-col">✓ Live phone screening + recording</td>
+            </tr>
+            <tr>
+              <td>Brand Pitch</td>
+              <td>Generic marketplace</td>
+              <td class="hrl-col">✓ Under Your Company Name</td>
+            </tr>
+            <tr>
+              <td>Pre-Visit Confirmation</td>
+              <td>None</td>
+              <td class="hrl-col">✓ Confirmed before rep dispatches</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="calculator">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="sec-tag">ROI Estimator</span>
+        <h2>Estimate Your Monthly Pipeline</h2>
+        <p>Move the sliders to preview potential revenue from qualified inspections.</p>
+      </div>
+
+      <div class="calc-card reveal">
+        <div>
+          <div class="slider-item">
+            <div class="slider-top"><label>Monthly Appointments</label><span id="l-appts">25</span></div>
+            <input type="range" id="r-appts" min="10" max="100" step="5" value="25">
+          </div>
+          <div class="slider-item">
+            <div class="slider-top"><label>Close Rate (%)</label><span id="l-close">30%</span></div>
+            <input type="range" id="r-close" min="15" max="60" step="5" value="30">
+          </div>
+          <div class="slider-item">
+            <div class="slider-top"><label>Average Job Value ($)</label><span id="l-job">$14,000</span></div>
+            <input type="range" id="r-job" min="8000" max="30000" step="1000" value="14000">
+          </div>
+        </div>
+        <div class="calc-out">
+          <div style="font-size: 0.82rem; letter-spacing: 1.5px; text-transform: uppercase; color: #CBD5E1;">Projected Monthly Revenue</div>
+          <div class="calc-num" id="out-rev">$105,000</div>
+          <p style="font-size: 0.92rem; color: #E2E8F0; margin-bottom: 18px;">Approx. <strong id="out-deals" style="color: var(--gold-bright);">7.5 jobs</strong> closed per month</p>
+          <a href="#book" class="btn btn-gold" style="width: 100%;">Claim Your ZIP Codes</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="packages" class="alt-bg">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="sec-tag">Packages</span>
+        <h2>Select Your Appointment Batch</h2>
+        <p>All plans include exclusive territory locking, custom filters, recordings, and 48-hour launch.</p>
+      </div>
+
+      <div class="plans-grid">
+        <div class="plan reveal">
+          <div>
+            <h3>Pilot</h3>
+            <p style="color: var(--muted); font-size: 0.9rem;">Test quality and show-up rates in your area.</p>
+            <div class="plan-appts">10 Appointments</div>
+            <ul>
+              <li><b class="check">✓</b> Exclusive ZIP Code Lock</li>
+              <li><b class="check">✓</b> Custom Qualification Rules</li>
+              <li><b class="check">✓</b> Call Recordings & Notes</li>
+            </ul>
+          </div>
+          <a href="#book" class="btn btn-outline" style="width: 100%;">Select Pilot</a>
+        </div>
+
+        <div class="plan featured reveal">
+          <div class="pop-badge">Most Popular</div>
+          <div>
+            <h3>Growth</h3>
+            <p style="color: var(--muted); font-size: 0.9rem;">Consistent weekly inspection flow for active reps.</p>
+            <div class="plan-appts">25 Appointments</div>
+            <ul>
+              <li><b class="check">✓</b> Multi-ZIP Territory Protection</li>
+              <li><b class="check">✓</b> Branded Outbound Callers</li>
+              <li><b class="check">✓</b> English & Spanish Calling</li>
+              <li><b class="check">✓</b> Pre-Visit Confirmation</li>
+            </ul>
+          </div>
+          <a href="#book" class="btn btn-gold" style="width: 100%;">Select Growth</a>
+        </div>
+
+        <div class="plan reveal">
+          <div>
+            <h3>Scale</h3>
+            <p style="color: var(--muted); font-size: 0.9rem;">High-volume pipeline for multi-rep teams.</p>
+            <div class="plan-appts">50 Appointments</div>
+            <ul>
+              <li><b class="check">✓</b> Expanded Territory Lock</li>
+              <li><b class="check">✓</b> Dedicated Calling Team</li>
+              <li><b class="check">✓</b> Priority Scheduling Support</li>
+            </ul>
+          </div>
+          <a href="#book" class="btn btn-outline" style="width: 100%;">Select Scale</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="book">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="sec-tag">Territory Check</span>
+        <h2>Lock Your Target ZIP Codes</h2>
+        <p>Submit your details to check availability in your service area.</p>
+      </div>
+
+      <div class="form-card reveal">
+        <form id="bookForm">
+          <div class="f-grid">
+            <div class="f-group">
+              <label>Full Name *</label>
+              <input type="text" required placeholder="John Smith">
+            </div>
+            <div class="f-group">
+              <label>Company Name *</label>
+              <input type="text" required placeholder="Top Cover Roofing">
+            </div>
+            <div class="f-group">
+              <label>Phone Number *</label>
+              <input type="tel" required placeholder="(555) 123-4567">
+            </div>
+            <div class="f-group">
+              <label>Email *</label>
+              <input type="email" required placeholder="john@company.com">
+            </div>
+            <div class="f-group">
+              <label>Target ZIP Codes / City *</label>
+              <input type="text" required placeholder="e.g. 30301, 30303 (Atlanta)">
+            </div>
+            <div class="f-group">
+              <label>Package</label>
+              <select>
+                <option>Pilot (10 Appointments)</option>
+                <option selected>Growth (25 Appointments)</option>
+                <option>Scale (50 Appointments)</option>
+              </select>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-gold" style="width: 100%; padding: 15px;">Check Territory Availability →</button>
+          <div class="done-box" id="doneBox">✓ Request received. We will review your ZIP codes and follow up shortly.</div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div style="display: flex; align-items: center; justify-content: center; gap: 10px; margin-bottom: 10px;">
+        <img src="HRL_logo.png" alt="HRL" style="width: 30px; height: 30px; border-radius: 7px;">
+        <strong style="color: #FFFFFF;">High Roofing Leads</strong>
+      </div>
+      <p>Outsourced Cold-Calling & Appointment Setting for Roofing Contractors.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Light / Dark Mode Toggle
+    const themeToggle = document.getElementById('themeToggle');
+    const themeIcon = document.getElementById('themeIcon');
+    const themeText = document.getElementById('themeText');
+
+    function applyTheme(isDark) {
+      document.body.classList.toggle('dark-mode', isDark);
+      themeIcon.textContent = isDark ? '☀️' : '🌙';
+      themeText.textContent = isDark ? 'Light' : 'Dark';
+      localStorage.setItem('hrl_theme', isDark ? 'dark' : 'light');
+    }
+
+    const savedTheme = localStorage.getItem('hrl_theme');
+    if (savedTheme === 'dark') applyTheme(true);
+
+    themeToggle.addEventListener('click', () => {
+      applyTheme(!document.body.classList.contains('dark-mode'));
+    });
+
+    // Scroll Progress + Staggered Reveal
+    const scrollProgress = document.getElementById('scrollProgress');
+    const reveals = document.querySelectorAll('.reveal');
+
+    function handleScroll() {
+      const scrollTop = window.scrollY;
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      scrollProgress.style.width = (docHeight > 0 ? (scrollTop / docHeight) * 100 : 0) + '%';
+
+      reveals.forEach((el, idx) => {
+        if (el.getBoundingClientRect().top < window.innerHeight - 65) {
+          setTimeout(() => el.classList.add('show'), (idx % 3) * 70);
+        }
+      });
+    }
+    window.addEventListener('scroll', handleScroll);
+    handleScroll();
+
+    // Stats Counter
+    let statsDone = false;
+    function handleStats() {
+      if (statsDone) return;
+      const bar = document.querySelector('.stats');
+      if (bar.getBoundingClientRect().top < window.innerHeight - 40) {
+        statsDone = true;
+        document.querySelectorAll('.stat-num').forEach(el => {
+          const target = +el.dataset.target;
+          let cur = 0;
+          const step = target / 45;
+          const t = setInterval(() => {
+            cur += step;
+            if (cur >= target) {
+              el.innerText = target.toLocaleString() + (target === 14200 ? '+' : '');
+              clearInterval(t);
+            } else {
+              el.innerText = Math.floor(cur).toLocaleString();
+            }
+          }, 25);
+        });
+      }
+    }
+    window.addEventListener('scroll', handleStats);
+    handleStats();
+
+    // Audio Players
+    let activeAudio = null;
+    let activeBtn = null;
+    const fmt = s => isNaN(s) ? '0:00' : `${Math.floor(s/60)}:${String(Math.floor(s%60)).padStart(2,'0')}`;
+
+    document.querySelectorAll('.play-btn').forEach(btn => {
+      const id = btn.dataset.audio;
+      const audio = document.getElementById(id);
+      const fill = document.getElementById('f-' + id);
+      const cur = document.getElementById('c-' + id);
+      const dur = document.getElementById('d-' + id);
+
+      audio.addEventListener('loadedmetadata', () => dur.innerText = fmt(audio.duration));
+      audio.addEventListener('timeupdate', () => {
+        fill.style.width = ((audio.currentTime / (audio.duration || 1)) * 100) + '%';
+        cur.innerText = fmt(audio.currentTime);
+      });
+      audio.addEventListener('ended', () => { btn.innerText = '▶'; fill.style.width = '0%'; });
+
+      btn.addEventListener('click', () => {
+        if (activeAudio && activeAudio !== audio) {
+          activeAudio.pause();
+          activeBtn.innerText = '▶';
+        }
+        if (audio.paused) {
+          audio.play().catch(() => alert('تأكد من وجود الملف في المسار: ' + audio.getAttribute('src')));
+          btn.innerText = '⏸';
+          activeAudio = audio;
+          activeBtn = btn;
+        } else {
+          audio.pause();
+          btn.innerText = '▶';
+        }
+      });
+    });
+
+    document.querySelectorAll('.prog-bar').forEach(bar => {
+      bar.addEventListener('click', e => {
+        const audio = document.getElementById(bar.dataset.for);
+        if (!isNaN(audio.duration)) {
+          const rect = bar.getBoundingClientRect();
+          audio.currentTime = ((e.clientX - rect.left) / rect.width) * audio.duration;
+        }
+      });
+    });
+
+    // ROI Calculator
+    const rAppts = document.getElementById('r-appts');
+    const rClose = document.getElementById('r-close');
+    const rJob = document.getElementById('r-job');
+    function calcROI() {
+      const a = +rAppts.value, c = +rClose.value, j = +rJob.value;
+      document.getElementById('l-appts').innerText = a;
+      document.getElementById('l-close').innerText = c + '%';
+      document.getElementById('l-job').innerText = '$' + j.toLocaleString();
+      const deals = a * (c / 100);
+      document.getElementById('out-deals').innerText = deals.toFixed(1) + ' jobs';
+      document.getElementById('out-rev').innerText = '$' + Math.round(deals * j).toLocaleString();
+    }
+    [rAppts, rClose, rJob].forEach(i => i.addEventListener('input', calcROI));
+    calcROI();
+
+    // Form Submit
+    document.getElementById('bookForm').addEventListener('submit', e => {
+      e.preventDefault();
+      document.getElementById('doneBox').style.display = 'block';
+      e.target.reset();
+    });
+  </script>
+</body>
+</html>
